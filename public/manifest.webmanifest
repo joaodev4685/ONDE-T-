@@ -1,0 +1,19 @@
+{
+  "name": "Onde Tá — Entregas em tempo real",
+  "short_name": "Onde Tá",
+  "description": "Rastreamento de entregas simples, humano e transparente.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFF8EF",
+  "theme_color": "#180B3B",
+  "icons": [
+    { "src": "/og.png", "sizes": "1200x630", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Entregador", "url": "/?view=driver" },
+    { "name": "Rastrear pedido", "url": "/?view=customer" },
+    { "name": "Painel do gestor", "url": "/?view=manager" }
+  ]
+}
